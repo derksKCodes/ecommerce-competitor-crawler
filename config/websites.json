@@ -1,0 +1,80 @@
+{
+  "rebatekey": {
+    "base_url": "https://rebatekey.com/",
+    "search_url": "rebates/",
+    "search_terms": [
+      "arts-crafts-sewing"
+    ],
+    "timeout": 45,
+    "delay": 25.0,
+    "max_retries": 2,
+    "selectors": {
+      "list_container": "div#page-1 div.row",
+      "product_card": "div.listing-card",
+      "product_link": "a.preview",
+      "product_title": "h1.listing-title",
+      "old_price": "h5.old-price del",
+      "new_price": "h4.new-price span",
+      "rebate": "div.percent",
+      "savings": "div.savings span",
+      "image": "div.slick-slide img",
+      "amazon_link": "div.mb-2-5 a[href*='amazon.com']",
+       "seller_name": "a#sellerProfileTriggerId",
+      "seller_url": "a#sellerProfileTriggerId",
+      "reviews": "span[data-asin] ~ span.a-size-base",
+      "ratings": "span#acrCustomerReviewText",
+      "business_name": "div.a-box-inner span:contains('Business Name:') + span",
+      "business_address": "div.a-box-inner div.indent-left span"
+    }
+  },
+  "vipon": {
+    "base_url": "https://vipon.com/",
+    "search_url": "products?s=",
+    "search_terms": ["electronic"],
+    "timeout": 50,
+    "delay": 20.0,
+    "max_retries": 2,
+    "selectors": {
+      "list_container": "div.products-list",
+      "product_card": "div.product-item",
+      "product_link": "a.product-title",
+      "product_title": "h1.product-title",
+      "old_price": "span.old-price",
+      "new_price": "span.new-price",
+      "discount": "span.discount",
+      "image": "div.product-gallery img",
+      "amazon_link": "a[href*='amazon.com']"
+    }
+  },
+  "slickdeals": {
+    "base_url": "https://slickdeals.net/",
+    "search_url": "newsearch.php?src=SearchBar&q=",
+    "search_terms": ["laptops"],
+    "timeout": 40,
+    "delay": 15.0,
+    "max_retries": 3,
+    "selectors": {
+      "list_container": "ul.dealTiles",
+      "product_card": "li.fpGridBox",
+      "product_link": "a.dealTitle",
+      "product_title": "h1.dealTitle",
+      "price": "div.price",
+      "discount": "span.discount",
+      "image": "div.dealImg img",
+      "amazon_link": "a[href*='amazon.com']"
+    }
+  },
+  "amazon": {
+    "timeout": 60,
+    "delay": 30.0,
+    "max_retries": 3,
+    "selectors": {
+      "seller_name": "a#sellerProfileTriggerId",
+      "seller_url": "a#sellerProfileTriggerId",
+      "reviews": "span#acrPopover",
+      "ratings": "span#acrCustomerReviewText",
+      "business_name": "div.a-box-inner span:contains('Business Name:') + span",
+      "business_address": "div.a-box-inner div.indent-left span"
+    }
+  }
+}
